@@ -2,4 +2,4 @@
 
 # Bingqi Fan
 
-**Senior C++ Engineer · Network Engineer**
+**Software Engineer · C++ · Networking · RTC · WebRTC · Open Source · Independent App Developer**
